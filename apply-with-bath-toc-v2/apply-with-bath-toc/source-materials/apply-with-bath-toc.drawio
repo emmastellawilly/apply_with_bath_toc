@@ -1,0 +1,234 @@
+<mxGraphModel dx="1178" dy="648" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Inputs&amp;nbsp;" vertex="1">
+      <mxGeometry height="30" width="120" x="70" y="50" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Activities&amp;nbsp;" vertex="1">
+      <mxGeometry height="30" width="120" x="290" y="50" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Outputs" vertex="1">
+      <mxGeometry height="30" width="120" x="510" y="50" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Short-term outcome&amp;nbsp;" vertex="1">
+      <mxGeometry height="30" width="160" x="710" y="50" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Long-term Outcome" vertex="1">
+      <mxGeometry height="30" width="160" x="960" y="50" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Outreach Officer grade 6 for around 6 hours/week" vertex="1">
+      <mxGeometry height="60" width="120" x="70" y="110" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Placement student for around 6 hours/week between September and January and ad-hoc post UCAS deadline" vertex="1">
+      <mxGeometry height="130" width="130" x="65" y="180" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="2 ambassadors for around 5 hours per week for personal statement 1:1 sessions" vertex="1">
+      <mxGeometry height="80" width="130" x="65" y="330" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="15-20 members of professional staff giving 300 hours in total for personal statement 1;1 sessions" vertex="1">
+      <mxGeometry height="80" width="130" x="70" y="430" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="5 ambassadors for around 2 hours a week each between September and January and ad-hoc post UCAS deadline" vertex="1">
+      <mxGeometry height="110" width="130" x="70" y="530" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-1" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.003;entryY=0.594;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WgBwzT9h1HtnE1BAhfPQ-19">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="1:1 personal statement sessions&amp;nbsp;" vertex="1">
+      <mxGeometry height="60" width="120" x="290" y="110" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-2" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WgBwzT9h1HtnE1BAhfPQ-20">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Live themed sessions, each ending with Q&amp;amp;A with student ambassadors" vertex="1">
+      <mxGeometry height="80" width="120" x="290" y="190" as="geometry" />
+    </mxCell>
+    <mxCell id="uYR0ZSApsdlCqsheiBov-4" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="uYR0ZSApsdlCqsheiBov-3">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Interactive Microsoft Teams group with session recordings, resources, useful links, and information about suport available from Bath for marginalised groups&amp;nbsp;" vertex="1">
+      <mxGeometry height="160" width="130" x="285" y="290" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-12" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#007FFF;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="WgBwzT9h1HtnE1BAhfPQ-21" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="345 personal statement sessions completed between September and January" vertex="1">
+      <mxGeometry height="90" width="120" x="510" y="110" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-18" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#FF0000;entryX=-0.014;entryY=0.576;entryDx=0;entryDy=0;" target="WgBwzT9h1HtnE1BAhfPQ-25" value="">
+      <mxGeometry relative="1" x="-0.5365" as="geometry">
+        <Array as="points">
+          <mxPoint x="670" y="265" />
+          <mxPoint x="670" y="510.2" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-22" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#FF0000;" target="WgBwzT9h1HtnE1BAhfPQ-22">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="630" y="250" />
+          <mxPoint x="680" y="250" />
+          <mxPoint x="680" y="235" />
+        </Array>
+        <mxPoint x="730" y="235" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-24" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#FF0000;" target="WgBwzT9h1HtnE1BAhfPQ-27">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="11 live themed sessions" vertex="1">
+      <mxGeometry height="90" width="120" x="510" y="220" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-26" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="WgBwzT9h1HtnE1BAhfPQ-30">
+      <mxGeometry relative="1" x="0.0078" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-30" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.009;entryY=0.343;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WgBwzT9h1HtnE1BAhfPQ-29">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="915" y="130" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Students engage positively with 1:1 personal statement sessions" vertex="1">
+      <mxGeometry height="70" width="130" x="730" y="110" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-29" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.008;entryY=0.325;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WgBwzT9h1HtnE1BAhfPQ-31">
+      <mxGeometry relative="1" x="-0.0761" as="geometry">
+        <Array as="points">
+          <mxPoint x="930" y="250" />
+          <mxPoint x="930" y="334" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-33" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WgBwzT9h1HtnE1BAhfPQ-29">
+      <mxGeometry relative="1" x="-0.0841" as="geometry">
+        <Array as="points">
+          <mxPoint x="900" y="220" />
+          <mxPoint x="900" y="157.5" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Students feel more confident about the quality of their personal statement&amp;nbsp;" vertex="1">
+      <mxGeometry height="70" width="130" x="730" y="200" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-27" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WgBwzT9h1HtnE1BAhfPQ-31">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-35" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WgBwzT9h1HtnE1BAhfPQ-29">
+      <mxGeometry relative="1" x="-0.1043" as="geometry">
+        <Array as="points">
+          <mxPoint x="950" y="300" />
+          <mxPoint x="950" y="171.9" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Students have a better understanding of the university application process&amp;nbsp;" vertex="1">
+      <mxGeometry height="70" width="130" x="730" y="290" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-28" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.015;entryY=0.646;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WgBwzT9h1HtnE1BAhfPQ-31">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-36" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.008;entryY=0.66;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WgBwzT9h1HtnE1BAhfPQ-29">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Students feel supported throughout the university application process&amp;nbsp;" vertex="1">
+      <mxGeometry height="70" width="140" x="730" y="379" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-38" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.906;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WgBwzT9h1HtnE1BAhfPQ-29">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Students engage positively with ambassador Q&amp;amp;A sessions&amp;nbsp;" vertex="1">
+      <mxGeometry height="70" width="130" x="730" y="470" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-32" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="WgBwzT9h1HtnE1BAhfPQ-29">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Students develop a better understanding of what it is like to be a student at Bath&amp;nbsp;" vertex="1">
+      <mxGeometry height="70" width="130" x="730" y="561" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-37" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.014;entryY=0.16;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WgBwzT9h1HtnE1BAhfPQ-29">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Students feel more confident making decisions about HE&amp;nbsp;" vertex="1">
+      <mxGeometry height="70" width="130" x="730" y="652" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Students have a better understanding of what support is available for marginalised groups through the application process and when studying at Bath" vertex="1">
+      <mxGeometry height="130" width="140" x="725" y="743" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Students feel they could fit in well socially and academically at Bath&amp;nbsp;" vertex="1">
+      <mxGeometry height="70" width="140" x="970" y="105" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Students perceive Bath as an inclusive and supportive environment for students from their background&amp;nbsp;" vertex="1">
+      <mxGeometry height="90" width="140" x="970" y="195" as="geometry" />
+    </mxCell>
+    <mxCell id="WgBwzT9h1HtnE1BAhfPQ-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Students feel confident to apply to higher tariff universities such as Bath&amp;nbsp;" vertex="1">
+      <mxGeometry height="90" width="150" x="960" y="305" as="geometry" />
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-14" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#007FFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.004;entryY=0.56;entryDx=0;entryDy=0;" target="WgBwzT9h1HtnE1BAhfPQ-22" value="">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="640" y="190" as="sourcePoint" />
+        <mxPoint x="740" y="180" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-16" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#007FFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="WgBwzT9h1HtnE1BAhfPQ-24" value="">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="600" y="326" as="sourcePoint" />
+        <mxPoint x="700" y="410" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-17" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#007FFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.001;entryY=0.612;entryDx=0;entryDy=0;" target="WgBwzT9h1HtnE1BAhfPQ-23" value="">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="640" y="165" as="sourcePoint" />
+        <mxPoint x="740" y="424" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-21" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#FF0000;entryX=0;entryY=0.557;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="WgBwzT9h1HtnE1BAhfPQ-26" value="">
+      <mxGeometry relative="1" x="-0.5586" as="geometry">
+        <Array as="points">
+          <mxPoint x="650" y="265" />
+          <mxPoint x="650" y="600" />
+        </Array>
+        <mxPoint x="640" y="275" as="sourcePoint" />
+        <mxPoint x="740" y="520" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-23" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#FF0000;entryX=-0.018;entryY=0.579;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="WgBwzT9h1HtnE1BAhfPQ-23" value="">
+      <mxGeometry relative="1" x="-0.516" as="geometry">
+        <Array as="points">
+          <mxPoint x="630" y="275" />
+          <mxPoint x="660" y="275" />
+          <mxPoint x="660" y="330.3" />
+        </Array>
+        <mxPoint x="640" y="275" as="sourcePoint" />
+        <mxPoint x="740" y="610" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="n8xqUqsKiaacjT3tco9U-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#0000FF;" value="In D&amp;amp;E plan this is worded as &quot;Students feel they could belong at the University of Bath&quot;" vertex="1">
+      <mxGeometry height="30" width="200" x="1130" y="130" as="geometry" />
+    </mxCell>
+    <mxCell id="uYR0ZSApsdlCqsheiBov-1" edge="1" parent="1" source="WgBwzT9h1HtnE1BAhfPQ-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WgBwzT9h1HtnE1BAhfPQ-30">
+      <mxGeometry relative="1" x="0.0419" as="geometry">
+        <Array as="points">
+          <mxPoint x="865" y="835" />
+          <mxPoint x="920" y="835" />
+          <mxPoint x="920" y="541" />
+          <mxPoint x="880" y="541" />
+          <mxPoint x="880" y="260" />
+        </Array>
+        <mxPoint x="1120" y="835" as="sourcePoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="uYR0ZSApsdlCqsheiBov-5" edge="1" parent="1" source="uYR0ZSApsdlCqsheiBov-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.021;entryY=0.614;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#009900;" target="WgBwzT9h1HtnE1BAhfPQ-28">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="640" y="400" />
+          <mxPoint x="640" y="822.2" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="uYR0ZSApsdlCqsheiBov-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="11 session recordings, 4 ambassador profile posts, 25 posts with information, resources and reminders" vertex="1">
+      <mxGeometry height="120" width="120" x="510" y="340" as="geometry" />
+    </mxCell>
+  </root>
+</mxGraphModel>
